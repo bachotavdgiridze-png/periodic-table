@@ -1,21 +1,32 @@
-.alkali-metal     { background-color: #FF6B6B; }
-.alkaline-earth   { background-color: #FFA94D; }
-.transition-metal { background-color: #FFD43B; }
-.post-transition  { background-color: #A9E34B; }
-.metalloid        { background-color: #38D9A9; }
-.nonmetal         { background-color: #4DABF7; }
-.halogen          { background-color: #748FFC; }
-.noble-gas        { background-color: #B197FC; }
-.lanthanide       { background-color: #F783AC; }
-.actinide         { background-color: #E599F7; }
-.unknown          { background-color: #DEE2E6; }
+.alkali-metal     { background-color: #FF6B6B; color: black;}
+.alkaline-earth   { background-color: #FFA94D; color:rgb(143, 143, 180); }
+.transition-metal { background-color: #FFD43B; color: #47412b35;}
+.post-transition  { background-color: #A9E34B; color: #68a111;}
+.metalloid        { background-color: #38D9A9; color: #020e0b;}
+.nonmetal         { background-color: #141516; color: #4DABF7;}
+.halogen          { background-color: #748FFC; color: #d7d7d7;}
+.noble-gas        { background-color: #B197FC; color: #e3dff2;}
+.lanthanide       { background-color: #F783AC; color: #0000005a;}
+.actinide         { background-color: #E599F7; color: #eddcf1;}
+.unknown          { background-color: #DEE2E6; color: white;}
 
 
 
-table, td {
-    border: 1px solid black;
+table  {
+    width: 100%;
 }
 
 div {
     text-align: center;
+    height: 100%;
+    padding: 5px 0;
+    width: 100%;
+    border-radius: 5px;
+    box-shadow: #585e5d 3px 3px;
+}
+
+
+.spacer-row td {
+    height: 20px;
+    background: transparent;
 }
