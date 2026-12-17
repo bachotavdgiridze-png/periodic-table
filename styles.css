@@ -1,0 +1,21 @@
+.alkali-metal     { background-color: #FF6B6B; }
+.alkaline-earth   { background-color: #FFA94D; }
+.transition-metal { background-color: #FFD43B; }
+.post-transition  { background-color: #A9E34B; }
+.metalloid        { background-color: #38D9A9; }
+.nonmetal         { background-color: #4DABF7; }
+.halogen          { background-color: #748FFC; }
+.noble-gas        { background-color: #B197FC; }
+.lanthanide       { background-color: #F783AC; }
+.actinide         { background-color: #E599F7; }
+.unknown          { background-color: #DEE2E6; }
+
+
+
+table, td {
+    border: 1px solid black;
+}
+
+div {
+    text-align: center;
+}
